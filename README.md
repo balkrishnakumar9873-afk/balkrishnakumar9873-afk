@@ -1,5 +1,15 @@
 # 💫 About Me:
+# 👋 About Me
 
+Hi! I'm **Balkrishna Yadav**, a passionate BCA student and aspiring Cybersecurity Professional.
+
+- 💻 Interested in Programming & Cybersecurity
+- 🔐 Exploring Ethical Hacking and Networking
+- 🚀 Learning C, C++, Python & Web Development
+- 🛠️ Building projects and improving my skills
+- 🎯 Goal: Become a Cybersecurity Expert
+
+**"Learning Every Day, Building Every Day."**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cyberkrishna07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/kumar-balkrishna-93a701310) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:balkrishnakumar9873@gmail.com) 
